@@ -1,0 +1,32 @@
+version: 1.0
+
+selection:
+  max_items: 7
+  min_score: 3
+
+base_score: 0
+
+sources:
+  official:
+    domains:
+      - make.wordpress.org
+      - developer.wordpress.org
+      - wordpress.org
+      - woocommerce.com
+    score: 3
+
+  trusted_media:
+    domains:
+      - wptavern.com
+      - smashingmagazine.com
+      - web.dev
+      - css-tricks.com
+    score: 2
+
+topics:
+  performance:
+    keywords: [performance, speed, lcp, cls, caching, rendering]
+    score: 2
+
+  security:
+    keywords: [security, vulnerabilit]()

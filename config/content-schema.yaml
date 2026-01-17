@@ -1,0 +1,41 @@
+article:
+  type: weekly_digest
+  language: pl
+  audience: senior_wordpress_developer
+
+frontmatter:
+  required:
+    - title
+    - description
+    - slug
+    - date
+    - author
+    - category
+    - tags
+    - source_week
+
+sections:
+  - id: intro
+    title: "Wprowadzenie"
+    purpose: "Kontekst i znaczenie zmian"
+
+  - id: what_changed
+    title: "Co się wydarzyło?"
+    purpose: "Fakty i zmiany techniczne"
+
+  - id: why_it_matters
+    title: "Dlaczego to istotne dla developerów?"
+    purpose: "Konsekwencje techniczne"
+
+  - id: impact
+    title: "Wpływ na projekty WordPress"
+    purpose: "Praktyczne implikacje"
+
+  - id: recommendations
+    title: "Rekomendacje"
+    purpose: "Ekspercka opinia autora"
+
+  - id: faq
+    title: "FAQ"
+    purpose: "SEO long-tail"
+    items: 4
